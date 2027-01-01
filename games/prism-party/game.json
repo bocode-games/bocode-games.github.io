@@ -152,9 +152,9 @@
       },
       {
         "q": {
-          "en": "Can I move my progress to a new iPhone?",
-          "ko": "새 아이폰으로 진행 상황 이전",
-          "ja": "新しい iPhone に進行状況を移せますか？"
+          "en": "Can I move my progress to a new phone?",
+          "ko": "새 휴대폰으로 진행 상황 이전",
+          "ja": "新しいスマホに進行状況を移せますか？"
         },
         "a": {
           "en": "Progress is stored on the device. The game has no account or server backup of its own.",
@@ -181,9 +181,9 @@
           "ja": "返金してもらうには？"
         },
         "a": {
-          "en": "Apple handles payments and refunds: https://reportaproblem.apple.com",
-          "ko": "결제와 환불은 Apple에서 처리합니다: https://reportaproblem.apple.com",
-          "ja": "お支払いと返金は Apple が対応します: https://reportaproblem.apple.com"
+          "en": "Payments and refunds are handled by the store you got the game from. App Store: https://reportaproblem.apple.com",
+          "ko": "결제와 환불은 게임을 내려받은 스토어에서 처리합니다. App Store: https://reportaproblem.apple.com",
+          "ja": "お支払いと返金は、ゲームをダウンロードしたストアが対応します。App Store: https://reportaproblem.apple.com"
         }
       },
       {
@@ -224,9 +224,9 @@
       }
     ],
     "contact": {
-      "en": "Tell us your iPhone model, iOS version and the game version shown at the bottom of Settings.",
-      "ko": "아이폰 기종, iOS 버전, 설정 맨 아래에 표시된 게임 버전을 함께 적어 주시면 더 빠르게 도와드릴 수 있습니다.",
-      "ja": "iPhone の機種、iOS のバージョン、設定のいちばん下にあるゲームのバージョンもお書きください。"
+      "en": "Tell us your phone model, its system version and the game version shown at the bottom of Settings.",
+      "ko": "휴대폰 기종, 운영체제 버전, 게임 설정 맨 아래에 표시된 게임 버전을 함께 적어 주시면 더 빠르게 도와드릴 수 있습니다.",
+      "ja": "スマホの機種、OS のバージョン、ゲームの「設定」のいちばん下にあるゲームのバージョンもお書きください。"
     }
   },
   "privacy": {
@@ -263,9 +263,9 @@
           "ja": "選べること"
         },
         "text": {
-          "en": "You can allow or refuse tracking when the game asks, and change it later in iPhone Settings > Privacy & Security > Tracking. In the EU, the UK and some other regions you are asked for consent before ads, and you can change your answer in the game under Settings > Ad Privacy Settings. Rewards and the number of ads are the same either way.",
-          "ko": "추적 허용 여부는 게임에서 요청할 때 선택할 수 있으며, 이후 아이폰 설정 > 개인정보 보호 및 보안 > 추적에서 변경할 수 있습니다. 유럽연합, 영국 등 일부 지역에서는 광고 표시 전에 동의를 요청하며, 게임의 설정 > 광고 개인정보 설정에서 변경할 수 있습니다. 어느 쪽을 선택하셔도 보상과 광고 수는 같습니다.",
-          "ja": "トラッキングの許可はゲームがたずねたときに選べます。あとから iPhone の「設定」>「プライバシーとセキュリティ」>「トラッキング」で変更できます。EU、イギリスなどでは広告の前に同意をたずね、ゲームの「設定」>「広告のプライバシー設定」から変更できます。どちらを選んでも、ほうびと広告の数は変わりません。"
+          "en": "You can allow or refuse tracking when the game asks, and change it later in the privacy section of your phone's settings. In the EU, the UK and some other regions you are asked for consent before ads, and you can change your answer in the game under Settings > Ad Privacy Settings. Rewards and the number of ads are the same either way.",
+          "ko": "추적 허용 여부는 게임에서 요청할 때 선택할 수 있으며, 이후 휴대폰 설정의 개인정보 보호 메뉴에서 변경할 수 있습니다. 유럽연합, 영국 등 일부 지역에서는 광고 표시 전에 동의를 요청하며, 게임의 설정 > 광고 개인정보 설정에서 변경할 수 있습니다. 어느 쪽을 선택하셔도 보상과 광고 수는 같습니다.",
+          "ja": "トラッキングの許可はゲームがたずねたときに選べます。あとからスマホの設定にあるプライバシーの項目で変更できます。EU、イギリスなどでは広告の前に同意をたずね、ゲームの「設定」>「広告のプライバシー設定」から変更できます。どちらを選んでも、ほうびと広告の数は変わりません。"
         }
       },
       {
@@ -275,9 +275,9 @@
           "ja": "お支払い"
         },
         "text": {
-          "en": "In-app purchases are processed by Apple. We never receive your card or payment details.",
-          "ko": "인앱 구매는 Apple에서 처리합니다. 당사는 카드나 결제 정보를 받지 않습니다.",
-          "ja": "アプリ内課金は Apple が処理します。カードや支払い情報を受け取ることはありません。"
+          "en": "In-app purchases are processed by the store you got the game from. We never receive your card or payment details.",
+          "ko": "인앱 구매는 게임을 내려받은 스토어에서 처리합니다. 당사는 카드나 결제 정보를 받지 않습니다.",
+          "ja": "アプリ内課金は、ゲームをダウンロードしたストアが処理します。カードや支払い情報を受け取ることはありません。"
         }
       },
       {
@@ -287,9 +287,9 @@
           "ja": "ランキング"
         },
         "text": {
-          "en": "If you are signed in to Game Center, your score and Pipi's outfit are sent to Apple's Game Center and shown with your Game Center nickname.",
-          "ko": "Game Center에 로그인되어 있으면 점수와 피피의 차림이 Apple의 Game Center로 전송되며, Game Center 별명과 함께 표시됩니다.",
-          "ja": "Game Center にサインインしていると、スコアとピピの衣装が Apple の Game Center に送信され、Game Center のニックネームとともに表示されます。"
+          "en": "If you are signed in to your phone's game service (Apple's Game Center on iPhone), your score and Pipi's outfit are sent to that service and shown with your nickname there.",
+          "ko": "휴대폰의 게임 서비스(아이폰은 Apple의 Game Center)에 로그인되어 있으면 점수와 피피의 차림이 그 서비스로 전송되며, 그 서비스의 별명과 함께 표시됩니다.",
+          "ja": "スマホのゲームサービス（iPhone では Apple の Game Center）にサインインしていると、スコアとピピの衣装がそのサービスに送信され、そこでのニックネームとともに表示されます。"
         }
       },
       {
