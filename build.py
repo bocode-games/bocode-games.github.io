@@ -16,6 +16,8 @@ MAIL = SITE["email"]
 GO = {"en": "See the game", "ko": "게임 보러 가기", "ja": "ゲームを見る"}
 NAV = {"en": ("Game", "Support", "Privacy"), "ko": ("게임 소개", "지원", "개인정보"), "ja": ("ゲーム紹介", "サポート", "プライバシー")}
 MAILH = {"en": "Questions? Send us an email", "ko": "문의는 이메일로 보내 주시기 바랍니다", "ja": "ご質問はメールでどうぞ"}
+# 홈과 게임 소개는 "~해요", 지원과 개인정보는 "~습니다"
+MAILH_SOFT = dict(MAILH, ko="궁금한 점은 메일로 보내 주세요")
 MORE = {"en": "More games", "ko": "다른 게임", "ja": "ほかのゲーム"}
 LANGL = {"en": "Language", "ko": "언어", "ja": "言語"}
 SUPPORT = {"en": "Support", "ko": "고객 지원", "ja": "サポート"}
@@ -89,7 +91,7 @@ def img(g, f): return "/%s/img/%s" % (g["slug"], f)
 def pics(g, fs): return "".join('<img src="%s" alt="">' % img(g, f) for f in fs)
 def lang(k): return '<select aria-label="%s">%s</select>' % (LANGL[k], "".join('<option value="%s"%s>%s</option>' % (a, " selected" if a == k else "", b) for a, b in LN))
 def bar(k): return '<div class="bar"><a class="j" href="/#%s">%s</a>%s</div>' % (k, esc(SITE["studio"]), lang(k))
-def foot(k): return '<footer class="pad"><div class="in"><h2 class="d">%s</h2><p>%s</p><small>© 2027 %s</small></div></footer>' % (MAILH[k], t("{mail}"), esc(SITE["owner"]))
+def foot(k, soft=False): return '<footer class="pad"><div class="in"><h2 class="d">%s</h2><p>%s</p><small>© 2027 %s</small></div></footer>' % ((MAILH_SOFT if soft else MAILH)[k], t("{mail}"), esc(SITE["owner"]))
 def stores(g): return "".join('<a class="btn" href="%s">%s</a>' % (esc(s["url"]), esc(s["name"])) for s in g["stores"])
 
 def doc(path, desc, g, secs):
@@ -104,12 +106,12 @@ def home(k, g, rest):
     more = "".join('<a href="/%s/#%s" style="%s"><img src="%s" alt=""><div><h3>%s</h3><p>%s</p></div></a>' % (x["slug"], k, esc(style(x)), img(x, x["icon"]), esc(x["name"][k]), esc(x["tagline"][k])) for x in rest)
     if more: more = '<div class="more pad"><div class="in"><h2 class="d">%s</h2>%s</div></div>' % (MORE[k], more)
     return '<div class="hero big">%s<div class="sun"><i></i></div>%s<div class="pad"><div class="in">%s<div class="t"><h1>%s</h1><p>%s</p><div class="go"><a class="btn" href="%s">%s</a><a href="%s">%s</a><a href="%s">%s</a></div></div></div></div><div class="cast">%s</div></div><div class="st pad"><div class="in"><h2 class="d">%s</h2><p>%s</p></div><ul class="in">%s</ul></div>%s%s' % (
-        SKY, FLOOR, bar(k), esc(g["name"][k]), esc(g["tagline"][k]), u(""), GO[k], u("support.html"), NAV[k][1], u("privacy.html"), NAV[k][2], pics(g, g["cast"]), esc(g["headline"][k]), esc(g["intro"][k]), feats, more, foot(k))
+        SKY, FLOOR, bar(k), esc(g["name"][k]), esc(g["tagline"][k]), u(""), GO[k], u("support.html"), NAV[k][1], u("privacy.html"), NAV[k][2], pics(g, g["cast"]), esc(g["headline"][k]), esc(g["intro"][k]), feats, more, foot(k, True))
 
 FILES = [("", "game"), ("support.html", "support"), ("privacy.html", "privacy")]
 def page(cur, k, g, h, sub, body):
     nav = "".join('<a class="nv" href="/%s/%s#%s"%s>%s</a>' % (g["slug"], f, k, ' aria-current="page"' if f == cur else "", n) for (f, _), n in zip(FILES, NAV[k]))
-    return '<div class="hero sub">%s<div class="pad"><div class="in n">%s<nav>%s</nav><div class="top"><img src="%s" alt=""><div><h1>%s</h1><p>%s</p></div></div></div></div><div class="pals">%s</div></div><main class="pad"><div class="in n">%s</div></main>%s' % (EDGE, bar(k), nav, img(g, g["icon"]), esc(h), esc(sub), pics(g, g["pals"][dict(FILES)[cur]]), body, foot(k))
+    return '<div class="hero sub">%s<div class="pad"><div class="in n">%s<nav>%s</nav><div class="top"><img src="%s" alt=""><div><h1>%s</h1><p>%s</p></div></div></div></div><div class="pals">%s</div></div><main class="pad"><div class="in n">%s</div></main>%s' % (EDGE, bar(k), nav, img(g, g["icon"]), esc(h), esc(sub), pics(g, g["pals"][dict(FILES)[cur]]), body, foot(k, cur == ""))
 def card(a, b): return '<div class="card"><h2>%s</h2><p>%s</p></div>' % (esc(a), t(b))
 
 def game_pages(g):
