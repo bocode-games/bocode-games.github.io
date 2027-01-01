@@ -34,6 +34,7 @@ https://bocode-games.github.io 의 원본이에요. `main`에 올리면 GitHub�
    - `colors`: `sky` 4색(위에서 아래로), `header` 3색. 흰 글자가 보이게 위쪽은 어두운 색으로
    - `stores`: `{"name": "App Store", "url": "https://..."}`. 출시한 곳만 넣어요
    - `privacy`: 그 게임이 **실제로** 모으는 정보를 써요. 다른 게임 것을 그대로 베끼지 마세요
+   - `sections`: 소개 페이지의 콘텐츠 구역. 위에서부터 차례로 나오고, 없으면 `features`가 카드로 나와요. 아래 표를 보세요
 5. `site.json`의 `games`에 폴더 이름을 더해요. 더하기 전에는 공개되지 않아요.
 6. 내 컴퓨터에서 보고(http://localhost:8000), 컴퓨터와 휴대폰 너비에서 세 언어를 확인해요.
    ```bash
@@ -42,6 +43,22 @@ https://bocode-games.github.io 의 원본이에요. `main`에 올리면 GitHub�
 7. 올려요. 자기 게임의 `games/<게임>/`과 `site.json`만 바꾸면 다른 게임과 부딪치지 않아요.
 
 디자인이 전혀 다른 페이지가 필요하면 `static/index.html`을 만들어요. 틀이 만든 페이지 대신 그 파일이 올라가요.
+
+### 소개 페이지 구역 (`sections`)
+
+모든 구역에 `type`, `band`(바탕색: `cream`, `plum`, `peach`, `pink`), `title`이 있어야 하고 `text`는 선택이에요. 예시는 `games/prism-party/game.json`에 있어요.
+
+| type | 모습 | 더 쓰는 칸 |
+|---|---|---|
+| `worlds` | 옆으로 넘기는 풍경 카드 | `items`: `image`(세로 그림 440x782), `character`, `name` |
+| `gems` | 모양 → 결과 그림 | `items`: `shape`(`#`이 칸), `gem`, `result`, `name`, `text` |
+| `lineup` | 캐릭터 네 줄 | `items`: `image`, `name`, 선택 `text` |
+| `phone` | 큰 화면 그림과 글 | `image`(언어별), 선택 `flip`(그림을 오른쪽에), `items`: `image`, `name` |
+| `outfits` | 그림 다섯 줄과 아래 넓은 그림 | `images`, `boards` |
+| `trio` | 그림, 이름, 설명 세 칸 | `items`: `image`, `name`, `text` |
+| `note` | 가운데 마무리 글 | `images` |
+
+콘텐츠는 계속 늘어나니 레벨 개수처럼 바뀌는 숫자는 쓰지 않아요.
 
 ## 글 쓰는 법
 

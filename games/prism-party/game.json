@@ -64,37 +64,31 @@
     "en": [
       "en-1.jpg",
       "en-2.jpg",
-      "en-3.jpg",
-      "en-5.jpg",
-      "en-6.jpg"
+      "en-3.jpg"
     ],
     "ko": [
       "ko-1.jpg",
       "ko-2.jpg",
-      "ko-3.jpg",
-      "ko-5.jpg",
-      "ko-6.jpg"
+      "ko-3.jpg"
     ],
     "ja": [
       "ja-1.jpg",
       "ja-2.jpg",
-      "ja-3.jpg",
-      "ja-5.jpg",
-      "ja-6.jpg"
+      "ja-3.jpg"
     ]
   },
   "features": [
     {
       "icon": "friend_bird.png",
       "title": {
-        "en": "100 levels",
-        "ko": "레벨 100개",
-        "ja": "100のレベル"
+        "en": "A new view in every land",
+        "ko": "지역마다 새로운 풍경",
+        "ja": "地域ごとに変わる景色"
       },
       "text": {
-        "en": "Match gems, bring light back to the world and meet new friends on the way.",
-        "ko": "보석을 맞춰 빛을 되찾고, 가는 길에 새 친구를 만나요.",
-        "ja": "宝石をそろえて光を取りもどし、旅の途中で新しい友だちに出会います。"
+        "en": "Travel from flower meadows to castles in the clouds.",
+        "ko": "꽃 들판에서 구름 위의 성까지 여행해요.",
+        "ja": "花の野原から雲の上のお城まで旅します。"
       }
     },
     {
@@ -102,25 +96,25 @@
       "title": {
         "en": "Bosses and special gems",
         "ko": "보스와 특수 보석",
-        "ja": "ボスと特殊ジェム"
+        "ja": "ボスと特殊宝石"
       },
       "text": {
-        "en": "Combine special gems for big blasts and take on slimes and other bosses.",
-        "ko": "특수 보석을 합쳐 크게 터뜨리고 슬라임 같은 보스와 겨뤄요.",
-        "ja": "特殊ジェムを組み合わせて大きく爆発させ、スライムなどのボスに挑みます。"
+        "en": "Combine special gems for big blasts and take on the bosses.",
+        "ko": "특수 보석을 합쳐 크게 터뜨리고 보스와 겨뤄요.",
+        "ja": "特殊宝石を組み合わせて大きく爆発させ、ボスに挑みます。"
       }
     },
     {
-      "icon": "friend_seal.png",
+      "icon": "relic_thunder.png",
       "title": {
         "en": "Prism Run",
         "ko": "프리즘 런",
         "ja": "プリズムラン"
       },
       "text": {
-        "en": "6 boards in a row with relics that stack up.",
-        "ko": "유물을 모으며 6판 연속 도전해요.",
-        "ja": "レリックを集めながら6ステージ連続チャレンジ。"
+        "en": "Collect relics and make every run different.",
+        "ko": "유물을 모으며 매번 다른 도전을 즐겨요.",
+        "ja": "レリックを集めて、毎回ちがう挑戦を楽しめます。"
       }
     },
     {
@@ -131,9 +125,9 @@
         "ja": "ピピのきせかえ"
       },
       "text": {
-        "en": "30+ outfits and 6 board themes.",
-        "ko": "의상 30가지 이상, 보드 테마 6가지가 있어요.",
-        "ja": "服30種類以上、ボードテーマ6種類。"
+        "en": "Change outfits and board themes to match your mood.",
+        "ko": "기분에 따라 의상과 보드 테마를 바꿔요.",
+        "ja": "気分に合わせて服とボードテーマを変えられます。"
       }
     }
   ],
@@ -323,5 +317,521 @@
         }
       }
     ]
-  }
+  },
+  "sections": [
+    {
+      "type": "worlds",
+      "band": "cream",
+      "title": {
+        "en": "Every land has its own view and a friend to meet",
+        "ko": "지역마다 다른 풍경, 새로운 친구",
+        "ja": "地域ごとにちがう景色と新しい友だち"
+      },
+      "text": {
+        "en": "Bring the light back to each land and the friend who lives there joins your journey.",
+        "ko": "빛을 되찾아 주면 그곳에 사는 친구가 여행에 함께해요.",
+        "ja": "光を取りもどすと、そこに住む友だちが旅に加わります。"
+      },
+      "items": [
+        {
+          "image": "world-0.jpg",
+          "character": "friend_bunny.png",
+          "name": {
+            "en": "Petal Meadow",
+            "ko": "꽃잎 들판",
+            "ja": "花びらの野原"
+          }
+        },
+        {
+          "image": "world-1.jpg",
+          "character": "friend_mole.png",
+          "name": {
+            "en": "Crystal Cave",
+            "ko": "수정 동굴",
+            "ja": "水晶のどうくつ"
+          }
+        },
+        {
+          "image": "world-2.jpg",
+          "character": "friend_sheep.png",
+          "name": {
+            "en": "Sunset Cloud Garden",
+            "ko": "노을 구름정원",
+            "ja": "夕やけ雲の庭"
+          }
+        },
+        {
+          "image": "world-3.jpg",
+          "character": "friend_seal.png",
+          "name": {
+            "en": "Ice Cave",
+            "ko": "얼음 동굴",
+            "ja": "氷のどうくつ"
+          }
+        },
+        {
+          "image": "world-4.jpg",
+          "character": "friend_fox.png",
+          "name": {
+            "en": "Starlight Desert",
+            "ko": "별빛 사막",
+            "ja": "星あかりの砂漠"
+          }
+        },
+        {
+          "image": "world-5.jpg",
+          "character": "friend_bird.png",
+          "name": {
+            "en": "Rainbow Sky",
+            "ko": "무지개 하늘",
+            "ja": "虹の空"
+          }
+        },
+        {
+          "image": "world-6.jpg",
+          "character": "friend_squirrel.png",
+          "name": {
+            "en": "Misty Forest",
+            "ko": "안개 숲",
+            "ja": "きりの森"
+          }
+        },
+        {
+          "image": "world-7.jpg",
+          "character": "friend_otter.png",
+          "name": {
+            "en": "Moonlight Lake",
+            "ko": "달빛 호수",
+            "ja": "月あかりの湖"
+          }
+        },
+        {
+          "image": "world-8.jpg",
+          "character": "friend_hedgehog.png",
+          "name": {
+            "en": "Cloud Castle",
+            "ko": "구름 성",
+            "ja": "雲のお城"
+          }
+        },
+        {
+          "image": "world-9.jpg",
+          "character": "friend_owl.png",
+          "name": {
+            "en": "Ashen Tower",
+            "ko": "잿빛 탑",
+            "ja": "灰色の塔"
+          }
+        }
+      ]
+    },
+    {
+      "type": "gems",
+      "band": "plum",
+      "title": {
+        "en": "The shape you match decides the special gem",
+        "ko": "모양에 따라 달라지는 특수 보석",
+        "ja": "そろえる形で変わる特殊宝石"
+      },
+      "text": {
+        "en": "Swap two special gems with each other for an even bigger blast.",
+        "ko": "특수 보석끼리 바꾸면 더 크게 터져요.",
+        "ja": "特殊宝石どうしを入れかえると、もっと大きく爆発します。"
+      },
+      "items": [
+        {
+          "shape": [
+            "####"
+          ],
+          "gem": "gem0n.png",
+          "result": "gem0h.png",
+          "name": {
+            "en": "Line Gem",
+            "ko": "라인 보석",
+            "ja": "ライン宝石"
+          },
+          "text": {
+            "en": "Clears a whole row or column.",
+            "ko": "가로나 세로 한 줄을 지워요.",
+            "ja": "横か縦の1列を消します。"
+          }
+        },
+        {
+          "shape": [
+            "###",
+            ".#.",
+            ".#."
+          ],
+          "gem": "gem2n.png",
+          "result": "gem2b.png",
+          "name": {
+            "en": "Bomb Gem",
+            "ko": "폭탄 보석",
+            "ja": "ばくだん宝石"
+          },
+          "text": {
+            "en": "Blasts everything around it.",
+            "ko": "둘레의 보석을 터뜨려요.",
+            "ja": "まわりの宝石を爆発させます。"
+          }
+        },
+        {
+          "shape": [
+            "##",
+            "##"
+          ],
+          "gem": "gem4n.png",
+          "result": "gem4f.png",
+          "name": {
+            "en": "Butterfly Gem",
+            "ko": "나비 보석",
+            "ja": "ちょうちょ宝石"
+          },
+          "text": {
+            "en": "Butterflies fly off to goals and obstacles.",
+            "ko": "나비가 목표와 장애물로 날아가요.",
+            "ja": "ちょうちょが目標や障害物へ飛んでいきます。"
+          }
+        },
+        {
+          "shape": [
+            "#####"
+          ],
+          "gem": "gem3n.png",
+          "result": "orb.png",
+          "name": {
+            "en": "Prism Orb",
+            "ko": "프리즘 오브",
+            "ja": "プリズムオーブ"
+          },
+          "text": {
+            "en": "Clears every gem of one color.",
+            "ko": "한 가지 색 보석을 모두 지워요.",
+            "ja": "1色の宝石をすべて消します。"
+          }
+        }
+      ]
+    },
+    {
+      "type": "lineup",
+      "band": "peach",
+      "title": {
+        "en": "Bosses, each with a trick of their own",
+        "ko": "저마다 다른 기술을 쓰는 보스",
+        "ja": "それぞれちがう技を使うボス"
+      },
+      "text": {
+        "en": "They spit slime, throw rocks and raise shields. Aim for the weak color, and after the battle they become your pals.",
+        "ko": "슬라임을 뱉고, 돌을 던지고, 방패를 들어요. 약점 색을 노려 이기면 보스와도 친구가 돼요.",
+        "ja": "スライムをはいたり、岩を投げたり、盾をかまえたり。弱点の色をねらって勝てば、ボスとも友だちになれます。"
+      },
+      "items": [
+        {
+          "image": "boss_slime.png",
+          "name": {
+            "en": "Sticky Slime",
+            "ko": "끈적 슬라임",
+            "ja": "ねばスライム"
+          }
+        },
+        {
+          "image": "boss_golem.png",
+          "name": {
+            "en": "Rock Golem",
+            "ko": "바위 골렘",
+            "ja": "いわゴーレム"
+          }
+        },
+        {
+          "image": "boss_witch.png",
+          "name": {
+            "en": "Shadow Witch",
+            "ko": "그림자 마녀",
+            "ja": "かげの魔女"
+          }
+        },
+        {
+          "image": "boss_king.png",
+          "name": {
+            "en": "Prism Lord",
+            "ko": "프리즘 군주",
+            "ja": "プリズム大王"
+          }
+        },
+        {
+          "image": "boss_vine.png",
+          "name": {
+            "en": "Thorn Vine",
+            "ko": "가시 덩굴",
+            "ja": "いばらのツル"
+          }
+        },
+        {
+          "image": "boss_octo.png",
+          "name": {
+            "en": "Moon Octopus",
+            "ko": "달빛 문어",
+            "ja": "月夜のタコ"
+          }
+        },
+        {
+          "image": "boss_knight.png",
+          "name": {
+            "en": "Cloud Knight",
+            "ko": "구름 기사",
+            "ja": "くもの騎士"
+          }
+        },
+        {
+          "image": "boss_mist.png",
+          "name": {
+            "en": "Ashen Mist",
+            "ko": "잿빛 안개",
+            "ja": "灰色のきり"
+          }
+        }
+      ]
+    },
+    {
+      "type": "phone",
+      "band": "plum",
+      "title": {
+        "en": "Prism Run",
+        "ko": "프리즘 런",
+        "ja": "プリズムラン"
+      },
+      "image": {
+        "en": "en-4.jpg",
+        "ko": "ko-4.jpg",
+        "ja": "ja-4.jpg"
+      },
+      "text": {
+        "en": "Play board after board, picking relics as you go, and face a boss at the end. The relics you choose change how each run plays.",
+        "ko": "판을 이어 가며 유물을 고르고, 마지막에 보스와 겨뤄요. 어떤 유물을 고르느냐에 따라 매번 다르게 풀려요.",
+        "ja": "ステージを続けて進みながらレリックを選び、最後にボスと対決。選んだレリックで毎回ちがう展開になります。"
+      },
+      "items": [
+        {
+          "image": "relic_piggy.png",
+          "name": {
+            "en": "Piggy Bank",
+            "ko": "돼지 저금통",
+            "ja": "ブタの貯金箱"
+          }
+        },
+        {
+          "image": "relic_hammer.png",
+          "name": {
+            "en": "Fairy Hammer",
+            "ko": "요정 망치",
+            "ja": "妖精のハンマー"
+          }
+        },
+        {
+          "image": "relic_thunder.png",
+          "name": {
+            "en": "Thunder Cloud",
+            "ko": "번개 구름",
+            "ja": "カミナリ雲"
+          }
+        },
+        {
+          "image": "relic_garden.png",
+          "name": {
+            "en": "Butterfly Garden",
+            "ko": "나비 정원",
+            "ja": "ちょうちょの庭"
+          }
+        },
+        {
+          "image": "relic_second.png",
+          "name": {
+            "en": "Four-Leaf Clover",
+            "ko": "네잎 클로버",
+            "ja": "四つ葉クローバー"
+          }
+        },
+        {
+          "image": "relic_gold.png",
+          "name": {
+            "en": "Golden Crown",
+            "ko": "황금 왕관",
+            "ja": "黄金の王冠"
+          }
+        }
+      ]
+    },
+    {
+      "type": "phone",
+      "band": "cream",
+      "flip": true,
+      "title": {
+        "en": "Friend Album",
+        "ko": "친구 앨범",
+        "ja": "なかまアルバム"
+      },
+      "image": {
+        "en": "en-5.jpg",
+        "ko": "ko-5.jpg",
+        "ja": "ja-5.jpg"
+      },
+      "text": {
+        "en": "The friends you meet greet you every day. Collect stars to open the stories you share, and take a photo together.",
+        "ko": "만난 친구들이 날마다 인사를 건네요. 별을 모으면 함께한 이야기가 열리고, 기념사진도 찍을 수 있어요.",
+        "ja": "出会った友だちが毎日あいさつしてくれます。星を集めるといっしょに過ごした物語が開き、記念写真も撮れます。"
+      },
+      "items": [
+        {
+          "image": "friend_bunny.png",
+          "name": {
+            "en": "Bomi",
+            "ko": "보미",
+            "ja": "ボミ"
+          }
+        },
+        {
+          "image": "friend_sheep.png",
+          "name": {
+            "en": "Mongsil",
+            "ko": "몽실",
+            "ja": "モコ"
+          }
+        },
+        {
+          "image": "friend_fox.png",
+          "name": {
+            "en": "Saru",
+            "ko": "사르",
+            "ja": "コン"
+          }
+        },
+        {
+          "image": "friend_squirrel.png",
+          "name": {
+            "en": "Doto",
+            "ko": "도토",
+            "ja": "ドト"
+          }
+        },
+        {
+          "image": "friend_otter.png",
+          "name": {
+            "en": "Pongi",
+            "ko": "퐁이",
+            "ja": "ポン"
+          }
+        },
+        {
+          "image": "friend_owl.png",
+          "name": {
+            "en": "Hoho",
+            "ko": "호호",
+            "ja": "ホーホー"
+          }
+        }
+      ]
+    },
+    {
+      "type": "outfits",
+      "band": "pink",
+      "title": {
+        "en": "Dress up Pipi and your board",
+        "ko": "피피도 보드도 내 마음대로",
+        "ja": "ピピもボードも自分らしく"
+      },
+      "text": {
+        "en": "Mix hats, glasses, wings and more, and change the look of the gems and board too.",
+        "ko": "모자, 안경, 날개를 골라 입히고 보석과 보드의 모습도 바꿔요.",
+        "ja": "ぼうし、めがね、羽を選んで着せて、宝石とボードの見た目も変えられます。"
+      },
+      "images": [
+        "pipm_joy_bunnyears.png",
+        "pipm_joy_wizard.png",
+        "pipm_joy_flower.png",
+        "pipm_joy_headphone.png",
+        "pipm_joy_crown.png",
+        "pipm_joy_foxears.png",
+        "pipm_joy_cloudhat.png",
+        "pipm_joy_wings.png",
+        "pipm_joy_glasses.png",
+        "pipm_joy_prism.png"
+      ],
+      "boards": [
+        "setPrev_crystal.png",
+        "setPrev_garden.png",
+        "setPrev_palace.png"
+      ]
+    },
+    {
+      "type": "trio",
+      "band": "plum",
+      "title": {
+        "en": "Something new every day",
+        "ko": "날마다 새로운 즐길 거리",
+        "ja": "毎日あたらしい楽しみ"
+      },
+      "items": [
+        {
+          "image": "scoreIc.png",
+          "name": {
+            "en": "Today's Missions",
+            "ko": "오늘의 미션",
+            "ja": "今日のミッション"
+          },
+          "text": {
+            "en": "Small goals with coin rewards, new each day.",
+            "ko": "매일 바뀌는 작은 목표를 이루고 코인을 받아요.",
+            "ja": "毎日変わる小さな目標を達成してコインをもらえます。"
+          }
+        },
+        {
+          "image": "orb.png",
+          "name": {
+            "en": "Daily Run",
+            "ko": "오늘의 런",
+            "ja": "デイリーラン"
+          },
+          "text": {
+            "en": "Everyone plays the same boards that day.",
+            "ko": "그날은 모두가 같은 보드에 도전해요.",
+            "ja": "その日は全員が同じボードに挑みます。"
+          }
+        },
+        {
+          "image": "rankIc.png",
+          "name": {
+            "en": "Leaderboards",
+            "ko": "순위",
+            "ja": "ランキング"
+          },
+          "text": {
+            "en": "Compare scores with players around the world.",
+            "ko": "전 세계 플레이어와 점수를 겨뤄요.",
+            "ja": "世界中のプレイヤーとスコアを競えます。"
+          }
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "band": "peach",
+      "title": {
+        "en": "The journey keeps growing",
+        "ko": "여행은 계속 이어져요",
+        "ja": "旅はこれからも続きます"
+      },
+      "text": {
+        "en": "New lands and things to do are on the way in updates.",
+        "ko": "새로운 지역과 즐길 거리를 업데이트로 계속 더할 예정이에요.",
+        "ja": "新しい地域や楽しみをアップデートで追加していく予定です。"
+      },
+      "images": [
+        "friend_bunny.png",
+        "friend_fox.png",
+        "pipm_joy_crown.png",
+        "friend_owl.png",
+        "friend_seal.png"
+      ]
+    }
+  ]
 }

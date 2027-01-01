@@ -27,7 +27,7 @@ ASK = {"en": ("Still need help?", "Email us"), "ko": ("추가 문의", "이메�
 SHOT = {"en": "Game screen", "ko": "게임 화면", "ja": "ゲーム画面"}
 
 CSS = """@font-face{font-family:Jua;src:url(/font/jua.woff2) format("woff2");font-display:swap}@font-face{font-family:Mochiy;src:url(/font/mochiy.woff2) format("woff2");font-display:swap}
-*{box-sizing:border-box;min-width:0}html{color-scheme:light;background:#1d0f45}body{margin:0;font:17px/1.65 -apple-system,system-ui,"Apple SD Gothic Neo","Hiragino Sans",sans-serif;color:#2b1747;background:#fff3ea;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}:lang(ja){word-break:normal}
+*{box-sizing:border-box;min-width:0}html{color-scheme:light;background:#1d0f45}body{margin:0;font:17px/1.65 -apple-system,system-ui,"Apple SD Gothic Neo","Hiragino Sans",sans-serif;color:#2b1747;background:#fff3ea;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}:lang(ja){word-break:normal;word-break:auto-phrase}
 h1,h2,.st p,.card p{text-wrap:pretty}h2.d{text-wrap:balance}h1,h2.d,.j,.more h3{font-family:Jua,sans-serif;font-weight:400;line-height:1.15;margin:0}:lang(ja) h1,:lang(ja) h2.d,:lang(ja) .more h3{font-family:Mochiy,sans-serif}.j{font-family:Jua,sans-serif!important}p{margin:0}img{display:block}a{color:#8a1f6d}
 .pad{padding-inline:max(5vw,20px)}.in{max-width:1160px;margin:auto}.in.n{max-width:760px}.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 18px;padding-block:16px}.bar a{color:#fff;text-decoration:none;display:inline-block;padding:9px 0;margin-right:18px}.bar .j{font-size:22px}.bar a:hover,.bar a[aria-current]{text-decoration:underline;text-underline-offset:6px}
 nav{display:flex;gap:4px 20px;flex-wrap:wrap}.nv{text-decoration:none;padding:9px 0}.nv[aria-current],.nv:hover{text-decoration:underline;text-underline-offset:6px}select{font:inherit;font-size:16px;color:#fff;background:#ffffff1f;border:1px solid #ffffff80;border-radius:99px;padding:8px 12px;cursor:pointer}option{color:#2b1747;background:#fff}
@@ -37,11 +37,19 @@ nav{display:flex;gap:4px 20px;flex-wrap:wrap}.nv{text-decoration:none;padding:9p
 .cast{position:absolute;bottom:52px;left:min(66%,calc(100% - 352px));transform:translateX(-50%);display:flex}.cast img{width:150px;height:150px;margin:0 -7px}.cast img:nth-child(3){transform:scale(1.25) translateY(-12px)}
 .st{padding-block:76px}.st div.in{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.st h2{font-size:clamp(32px,3.6vw,44px)}.st .in>p{font-size:18px}.st ul{list-style:none;padding:0;margin-top:52px;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}.st li img{width:112px;height:112px;margin:0 0 10px -8px}.st h3{font-size:19px;line-height:1.35;margin:0 0 4px}
 .more{padding-bottom:76px}.more h2{font-size:clamp(28px,3vw,36px);margin-bottom:20px}.more .in>a{display:flex;gap:20px;align-items:center;padding:20px;margin-bottom:14px;border-radius:24px;color:#fff;text-decoration:none;background:linear-gradient(100deg,var(--h1),var(--h3))}.more img{width:96px;height:96px;border-radius:22px;flex:none}.more h3{font-size:26px}footer{background:#1d0f45;color:#fff;padding-block:44px}footer a{color:#fff}footer h2{font-size:24px;margin-bottom:4px}footer small{display:block;margin-top:18px;font-size:14px;color:#cdbfee}
-.sub{background:linear-gradient(var(--h1),var(--h2) 60%,var(--h3))}.top{display:flex;gap:20px;align-items:center;padding-block:26px 104px}.top img{width:88px;height:88px;border-radius:20px;flex:none}.top h1{font-size:clamp(30px,5vw,42px)}:lang(ja) .top h1{font-size:clamp(24px,4vw,34px)}.top p{margin-top:6px}.pals{position:absolute!important;right:max(5vw,calc(50% - 380px));bottom:20px;display:flex}.pals img{width:104px;height:104px;margin-left:-4px}.sub>svg{height:120px;top:auto;bottom:-1px}
-main{padding-block:8px 64px}.card{background:#fff;border-radius:18px;padding:20px 22px;margin-bottom:12px}.card h2{font-size:18px;line-height:1.4;margin:0 0 4px}.ask{background:#ffd98a}.ask .btn{margin-top:14px;background:#5a1f7a;color:#fff}.ask small{display:block;margin-top:8px;font-size:15px}
+.sub{background:linear-gradient(var(--h1),var(--h2) 60%,var(--h3))}.top{display:flex;gap:20px;align-items:center;padding-block:26px 104px}.top img{width:88px;height:88px;border-radius:20px;flex:none}.top h1{font-size:clamp(30px,5vw,42px)}:lang(ja) .top h1{font-size:clamp(24px,4vw,34px)}.top p{margin-top:6px}.pals{position:absolute!important;right:max(5vw,calc(50% - 380px));bottom:20px;display:flex}.pals img{width:104px;height:104px;margin-left:-4px}.pals.w{right:max(5vw,calc(50% - 580px))}.sub>svg{height:120px;top:auto;bottom:-1px}
+main{padding-block:8px 64px}main.wide{padding-bottom:0}.card{background:#fff;border-radius:18px;padding:20px 22px;margin-bottom:12px}.card h2{font-size:18px;line-height:1.4;margin:0 0 4px}.ask{background:#ffd98a}.ask .btn{margin-top:14px;background:#5a1f7a;color:#fff}.ask small{display:block;margin-top:8px;font-size:15px}
 .shots{display:flex;gap:14px;overflow-x:auto;padding-bottom:20px;margin-bottom:10px;scroll-snap-type:x proximity}.shots img{width:210px;height:auto;border-radius:18px;flex:none;scroll-snap-align:start}
+.band{padding-block:72px}.band h2{font-size:clamp(28px,3.6vw,42px);text-wrap:balance}.band .lead{font-size:18px;margin-top:12px;max-width:620px;text-wrap:pretty}.plum{background:#34186f;color:#fff}.peach{background:#ffd98a}.pink{background:#ffc4d6}.band img{max-width:none}.band+.band.cream{padding-top:72px}
+ul.r{list-style:none;padding:0;margin:0}ul.worlds{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;margin-top:32px;padding:0 max(5vw,20px,calc(50% - 580px)) 14px;scroll-padding-inline:max(5vw,20px,calc(50% - 580px))}.worlds li{position:relative;flex:none;width:220px;aspect-ratio:9/15;border-radius:24px;overflow:hidden;background-size:cover;background-position:bottom;scroll-snap-align:start;color:#fff}.worlds h3{position:absolute;inset:0 0 auto;padding:18px 18px 40px;font-size:21px;line-height:1.25;background:linear-gradient(#1d0f45b3,transparent)}.worlds img{position:absolute;left:50%;bottom:10px;width:130px;height:130px;margin-left:-65px}
+.gems{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:40px!important}.make{display:flex;align-items:center;gap:10px;height:104px}.mini{display:grid;gap:2px;flex:none}.mini i{width:25px;height:25px;border-radius:6px}.mini i.c{background:#1d0f45 var(--gem) 50%/23px no-repeat}.make svg{width:18px;flex:none}.make>img{width:76px;height:76px;flex:none}@media(max-width:1060px){.gems{grid-template-columns:1fr 1fr}}.band h3{font-family:Jua,sans-serif;font-weight:400;font-size:21px;line-height:1.3;margin:0}:lang(ja) .band h3{font-family:Mochiy,sans-serif;font-size:18px}.band li p{margin-top:4px}
+.line{display:grid;grid-template-columns:repeat(4,1fr);gap:26px 16px;margin-top:36px!important;text-align:center}.line img{width:140px;height:140px;margin:0 auto 6px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}.duo .ph{width:min(300px,80%);border-radius:28px;margin:auto}.duo.flip .ph{order:2}.relics{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 12px;margin-top:30px!important;text-align:center;font-size:15px;line-height:1.35}.relics img{width:84px;height:84px;margin:0 auto 6px}
+.wear{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:32px;justify-items:center}.wear img{width:min(150px,100%);height:auto}.boards{display:flex;justify-content:center;gap:16px;margin-top:30px}.boards img{width:min(200px,calc(33.3% - 11px));height:auto;border-radius:16px}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:32px!important}.trio img{width:72px;height:72px;object-fit:contain;margin-bottom:12px}.note{text-align:center;padding-bottom:36px}.note .lead{margin-inline:auto}.note .f{display:flex;justify-content:center;margin-top:26px}.note .f img{width:min(120px,19vw);height:auto}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:960px;margin:auto}.three img{width:100%;height:auto;border-radius:24px}.shotband{padding-block:20px 8px}
 a:focus-visible,select:focus-visible{outline:3px solid #ffd43b;outline-offset:3px}.js section[lang]{display:none}.js section[lang].on{display:block}
-@media(max-width:760px){.star{display:none}.pals img{width:62px;height:62px}.pals{bottom:12px;right:14px}.big{height:800px}.sun,.cast{left:50%}.sun{top:350px;width:340px;height:340px}.sun i{width:264px;height:264px}.t{padding-top:26px}.t p{font-size:19px;margin-top:10px}.go{margin-top:18px}.cast{bottom:38px}.cast img{width:94px;height:94px;margin:0 -9px}.st{padding-block:48px}.st div.in{grid-template-columns:1fr;gap:14px}.st ul{grid-template-columns:1fr 1fr;gap:26px 18px;margin-top:34px}.st li img{width:92px;height:92px}.top{padding-block:14px 84px}.top img{width:72px;height:72px;border-radius:17px}.sub>svg{height:80px}.bar a{margin-right:14px}}"""
+@media(max-width:760px){.band{padding-block:52px}.gems{grid-template-columns:1fr 1fr;gap:30px 16px}.make{height:88px;gap:6px}.mini i{width:16px;height:16px;border-radius:4px}.mini i.c{background-size:15px}.make svg{width:13px}.make>img{width:58px;height:58px}.worlds li{width:158px}.worlds img{width:108px;height:108px;margin-left:-54px}.worlds h3{font-size:18px}.line{gap:22px 6px}.line img{width:82px;height:82px}.band .line h3{font-size:15px}:lang(ja) .band .line h3{font-size:12px;letter-spacing:-.04em;white-space:nowrap}.duo{grid-template-columns:1fr;gap:32px}.duo .ph,.duo.flip .ph{order:2;width:min(260px,76%)}.wear{gap:4px}.trio{grid-template-columns:1fr;gap:24px}.trio li{display:grid;grid-template-columns:60px 1fr;column-gap:16px}.trio img{width:56px;height:56px;grid-row:1/3;margin:0}.three{display:flex;overflow-x:auto;gap:14px;margin-right:calc(-1*max(5vw,20px));padding-bottom:8px;scroll-snap-type:x proximity}.three img{width:220px;flex:none;border-radius:18px;scroll-snap-align:start}.star{display:none}.pals img{width:62px;height:62px}.pals{bottom:12px;right:14px}.big{height:800px}.sun,.cast{left:50%}.sun{top:350px;width:340px;height:340px}.sun i{width:264px;height:264px}.t{padding-top:26px}.t p{font-size:19px;margin-top:10px}.go{margin-top:18px}.cast{bottom:38px}.cast img{width:94px;height:94px;margin:0 -9px}.st{padding-block:48px}.st div.in{grid-template-columns:1fr;gap:14px}.st ul{grid-template-columns:1fr 1fr;gap:26px 18px;margin-top:34px}.st li img{width:92px;height:92px}.top{padding-block:14px 84px}.top img{width:72px;height:72px;border-radius:17px}.sub>svg{height:80px}.bar a{margin-right:14px}}"""
 JS = """(function(){var d=document,r=d.documentElement,L=['en','ko','ja'];r.className='js';function get(){var h=location.hash.slice(1);if(L.indexOf(h)>=0)return h;var n=(navigator.language||'en').slice(0,2);return L.indexOf(n)>=0?n:'en'}
 function set(l){r.lang=l;d.querySelectorAll('section[lang]').forEach(function(s){var on=s.lang===l;s.classList.toggle('on',on);if(on)d.title=s.dataset.t});d.querySelectorAll('select').forEach(function(x){x.value=l})}
 d.querySelectorAll('select').forEach(function(x){x.onchange=function(){history.replaceState(null,'','#'+x.value);set(x.value);scrollTo(0,0)}});addEventListener('hashchange',function(){set(get());scrollTo(0,0)});set(get())})()"""
@@ -109,23 +117,54 @@ def home(k, g, rest):
         SKY, FLOOR, bar(k), esc(g["name"][k]), esc(g["tagline"][k]), u(""), GO[k], u("support.html"), NAV[k][1], u("privacy.html"), NAV[k][2], pics(g, g["cast"]), esc(g["headline"][k]), esc(g["intro"][k]), feats, more, foot(k, True))
 
 FILES = [("", "game"), ("support.html", "support"), ("privacy.html", "privacy")]
-def page(cur, k, g, h, sub, body):
+def page(cur, k, g, h, sub, body, wide=False):
+    body = "<main class=\"wide\">%s</main>" % body if wide else '<main class="pad"><div class="in n">%s</div></main>' % body
     nav = "".join('<a class="nv" href="/%s/%s#%s"%s>%s</a>' % (g["slug"], f, k, ' aria-current="page"' if f == cur else "", n) for (f, _), n in zip(FILES, NAV[k]))
-    return '<div class="hero sub">%s<div class="pad"><div class="in n">%s<nav>%s</nav><div class="top"><img src="%s" alt=""><div><h1>%s</h1><p>%s</p></div></div></div></div><div class="pals">%s</div></div><main class="pad"><div class="in n">%s</div></main>%s' % (EDGE, bar(k), nav, img(g, g["icon"]), esc(h), esc(sub), pics(g, g["pals"][dict(FILES)[cur]]), body, foot(k, cur == ""))
+    return '<div class="hero sub">%s<div class="pad"><div class="%s">%s<nav>%s</nav><div class="top"><img src="%s" alt=""><div><h1>%s</h1><p>%s</p></div></div></div></div><div class="pals%s">%s</div></div>%s%s' % (EDGE, "in" if wide else "in n", bar(k), nav, img(g, g["icon"]), esc(h), esc(sub), " w" if wide else "", pics(g, g["pals"][dict(FILES)[cur]]), body, foot(k, cur == ""))
 def card(a, b): return '<div class="card"><h2>%s</h2><p>%s</p></div>' % (esc(a), t(b))
+
+ARROW = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M10 4l6 6-6 6" fill="none" stroke="#ffd98a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+def sections(g, k):
+    """소개 페이지의 콘텐츠 구역. 종류와 쓰는 칸은 README.md 에 있다"""
+    out = []
+    for s in g.get("sections", []):
+        kind, items = s["type"], s.get("items", [])
+        head = '<h2 class="d">%s</h2>' % esc(s["title"][k]) + ('<p class="lead">%s</p>' % esc(s["text"][k]) if s.get("text") else "")
+        pic = lambda f, a="": '<img src="%s" alt="%s" loading="lazy">' % (img(g, f), a)
+        li = lambda x: "<li>%s<h3>%s</h3>%s</li>" % (pic(x["image"]), esc(x["name"][k]), "<p>%s</p>" % esc(x["text"][k]) if x.get("text") else "")
+        if kind == "worlds":
+            row = "".join('<li style="background-image:url(%s)"><h3>%s</h3>%s</li>' % (img(g, x["image"]), esc(x["name"][k]), pic(x["character"])) for x in items)
+            out.append('<div class="band %s"><div class="pad"><div class="in">%s</div></div><ul class="r worlds" tabindex="0" aria-label="%s">%s</ul></div>' % (s["band"], head, esc(s["title"][k]), row)); continue
+        if kind == "gems":
+            def mini(x):
+                w = max(map(len, x["shape"]))
+                return '<span class="mini" style="grid-template-columns:repeat(%d,auto);--gem:url(%s)">%s</span>' % (w, img(g, x["gem"]), "".join('<i class="c"></i>' if c == "#" else "<i></i>" for line in x["shape"] for c in line.ljust(w, ".")))
+            body = head + '<ul class="r gems">%s</ul>' % "".join('<li><div class="make">%s%s%s</div><h3>%s</h3><p>%s</p></li>' % (mini(x), ARROW, pic(x["result"]), esc(x["name"][k]), esc(x["text"][k])) for x in items)
+        elif kind == "lineup": body = head + '<ul class="r line">%s</ul>' % "".join(map(li, items))
+        elif kind == "trio": body = head + '<ul class="r trio">%s</ul>' % "".join(map(li, items))
+        elif kind == "phone":
+            rel = '<ul class="r relics">%s</ul>' % "".join("<li>%s%s</li>" % (pic(x["image"]), esc(x["name"][k])) for x in items) if items else ""
+            body = '<div class="duo%s"><img class="ph" src="%s" width="560" height="1217" style="height:auto" loading="lazy" alt="%s"><div>%s%s</div></div>' % (" flip" if s.get("flip") else "", img(g, s["image"][k]), esc(s["title"][k]), head, rel)
+        elif kind == "outfits": body = head + '<div class="wear">%s</div>' % "".join(map(pic, s["images"])) + ('<div class="boards">%s</div>' % "".join(map(pic, s["boards"])) if s.get("boards") else "")
+        elif kind == "note": body = '<div class="note">%s<div class="f">%s</div></div>' % (head, "".join(map(pic, s.get("images", []))))
+        else: sys.exit("%s: 모르는 구역 종류예요: %s" % (g["slug"], kind))
+        out.append('<div class="band pad %s"><div class="in">%s</div></div>' % (s["band"], body))
+    return "".join(out)
 
 def game_pages(g):
     s, n = g["slug"], g["name"]
+    full = bool(g.get("sections"))
     def intro(k):
-        shots = "".join('<img src="%s" width="210" height="457" loading="lazy" alt="%s %d">' % (img(g, f), SHOT[k], i + 1) for i, f in enumerate(g["screenshots"][k]))
-        if shots: shots = '<div class="shots" tabindex="0" role="group" aria-label="%s">%s</div>' % (SHOT[k], shots)
+        shots = "".join('<img src="%s" width="420" height="913" alt="%s %d">' % (img(g, f), SHOT[k], i + 1) for i, f in enumerate(g["screenshots"][k]))
+        if shots: shots = '<div class="three" tabindex="0" role="group" aria-label="%s">%s</div>' % (SHOT[k], shots)
         buy = stores(g)
         if buy: buy = '<div class="card ask go">%s</div>' % buy
+        if full: return '<div class="pad shotband"><div class="in">%s%s</div></div>%s' % (buy, shots, sections(g, k))
         return buy + shots + "".join(card(f["title"][k], f["text"][k]) for f in g["features"])
     def help_(k):
         ask = '<div class="card ask"><h2>%s</h2><p>%s</p><a class="btn" href="mailto:%s?subject=%s">%s</a><small>%s</small></div>' % (ASK[k][0], esc(g["support"]["contact"][k]), MAIL, n["en"].replace("&", "%26").replace(" ", "%20"), ASK[k][1], MAIL)
         return "".join(card(x["q"][k], x["a"][k]) for x in g["support"]["faq"]) + ask
-    doc(s + "/index.html", g["tagline"]["en"], g, [(k, n[k], page("", k, g, n[k], g["tagline"][k], intro(k))) for k in LANGS])
+    doc(s + "/index.html", g["tagline"]["en"], g, [(k, n[k], page("", k, g, n[k], g["tagline"][k], intro(k), full)) for k in LANGS])
     doc(s + "/support.html", n["en"] + " support", g, [(k, SUPPORT[k] + " | " + n[k], page("support.html", k, g, SUPPORT[k], g["support"]["lead"][k], help_(k))) for k in LANGS])
     doc(s + "/privacy.html", n["en"] + " privacy policy", g, [(k, PRIVACY[k] + " | " + n[k], page("privacy.html", k, g, PRIVACY[k], UPDATED[k] + g["privacy"]["updated"], "".join(card(x["title"][k], x["text"][k]) for x in g["privacy"]["sections"]))) for k in LANGS])
     if (R / "games" / s / "img").is_dir(): shutil.copytree(R / "games" / s / "img", O / s / "img", dirs_exist_ok=True)
@@ -152,7 +191,7 @@ def fonts():
     titles = {"ko": done, "ja": ja}
     for g in GAMES:
         for k, have in titles.items():
-            miss = {c for s in (g["name"][k], g["headline"][k]) for c in s if ord(c) > 127 and ord(c) not in have}
+            miss = {c for s in [g["name"][k], g["headline"][k]] + [x["title"][k] for x in g.get("sections", [])] for c in s if ord(c) > 127 and ord(c) not in have}
             if miss: print("알림: %s 제목의 %s 글자는 제목 글꼴에 없어서 기본 글꼴로 보여요: %s" % (g["slug"], k, "".join(sorted(miss))))
 
 def build():
