@@ -74,4 +74,4 @@ https://bocode-games.github.io 의 원본이에요. `main`에 올리면 GitHub�
 git config user.email 6459521+RomiTT@users.noreply.github.com
 ```
 
-제목 글꼴은 Jua와 Mochiy Pop One이에요 (SIL OFL 1.1, `fonts/LICENSE.txt`).
+제목 글꼴은 Jua와 Mochiy Pop One이에요 (SIL OFL 1.1, `fonts/LICENSE.txt`). 지원과 개인정보 페이지 본문은 나눔스퀘어라운드예요 (SIL OFL 1.1). 나눔 글꼴은 줄인 파일에 원래 이름을 쓸 수 없어서 `build.py` 가 안쪽 이름을 바꿔요.
