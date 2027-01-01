@@ -1,0 +1,327 @@
+{
+  "name": {
+    "en": "Prism Party",
+    "ko": "프리즘 파티",
+    "ja": "プリズムパーティー"
+  },
+  "tagline": {
+    "en": "Match gems and bring back the light",
+    "ko": "보석을 맞춰 빛을 되찾는 매치3 퍼즐",
+    "ja": "宝石をそろえて光を取りもどすマッチ3パズル"
+  },
+  "headline": {
+    "en": "A gem-filled journey to bring back the light",
+    "ko": "잃어버린 빛을 되찾는 보석 여행",
+    "ja": "失われた光を取りもどす宝石の旅"
+  },
+  "intro": {
+    "en": "Match three gems of the same color to clear the board. Travel with Pipi from flower hills to castles in the sky, and collect memories with the friends you meet.",
+    "ko": "같은 색 보석 세 개를 맞춰 스테이지를 완료하는 게임입니다. 피피와 함께 꽃 언덕에서 하늘의 성까지 여행하며, 도중에 만난 친구들의 추억을 모을 수 있습니다.",
+    "ja": "同じ色の宝石を3つそろえてステージをクリア。ピピといっしょに花の丘から空の城まで旅をして、途中で出会う友だちとの思い出を集めましょう。"
+  },
+  "icon": "icon.png",
+  "share_image": "og.jpg",
+  "hero": {
+    "image": "icon.png",
+    "zoom": 159
+  },
+  "cast": [
+    "friend_fox.png",
+    "friend_bunny.png",
+    "pipm_joy_crown.png",
+    "boss_slime.png",
+    "friend_owl.png"
+  ],
+  "colors": {
+    "sky": [
+      "#34186f",
+      "#8a2f8f",
+      "#e8588a",
+      "#ffae6b"
+    ],
+    "header": [
+      "#34186f",
+      "#7d2b8b",
+      "#b83a86"
+    ]
+  },
+  "pals": {
+    "game": [
+      "friend_fox.png",
+      "pipm_joy_crown.png"
+    ],
+    "support": [
+      "friend_owl.png",
+      "pipm_joy_flower.png"
+    ],
+    "privacy": [
+      "friend_bird.png",
+      "friend_squirrel.png"
+    ]
+  },
+  "stores": [],
+  "screenshots": {
+    "en": [
+      "en-1.jpg",
+      "en-2.jpg",
+      "en-3.jpg",
+      "en-5.jpg",
+      "en-6.jpg"
+    ],
+    "ko": [
+      "ko-1.jpg",
+      "ko-2.jpg",
+      "ko-3.jpg",
+      "ko-5.jpg",
+      "ko-6.jpg"
+    ],
+    "ja": [
+      "ja-1.jpg",
+      "ja-2.jpg",
+      "ja-3.jpg",
+      "ja-5.jpg",
+      "ja-6.jpg"
+    ]
+  },
+  "features": [
+    {
+      "icon": "friend_bird.png",
+      "title": {
+        "en": "100 levels",
+        "ko": "레벨 100개",
+        "ja": "100のレベル"
+      },
+      "text": {
+        "en": "Match gems, bring light back to the world and meet new friends on the way.",
+        "ko": "보석을 맞춰 빛을 되찾고, 여행길에서 새로운 친구를 만납니다.",
+        "ja": "宝石をそろえて光を取りもどし、旅の途中で新しい友だちに出会います。"
+      }
+    },
+    {
+      "icon": "boss_octo.png",
+      "title": {
+        "en": "Bosses and special gems",
+        "ko": "보스와 특수 보석",
+        "ja": "ボスと特殊ジェム"
+      },
+      "text": {
+        "en": "Combine special gems for big blasts and take on slimes and other bosses.",
+        "ko": "특수 보석을 합쳐 크게 터뜨리고 슬라임 같은 보스와 대결합니다.",
+        "ja": "特殊ジェムを組み合わせて大きく爆発させ、スライムなどのボスに挑みます。"
+      }
+    },
+    {
+      "icon": "friend_seal.png",
+      "title": {
+        "en": "Prism Run",
+        "ko": "프리즘 런",
+        "ja": "プリズムラン"
+      },
+      "text": {
+        "en": "6 boards in a row with relics that stack up.",
+        "ko": "유물을 모으며 6판에 연속으로 도전합니다.",
+        "ja": "レリックを集めながら6ステージ連続チャレンジ。"
+      }
+    },
+    {
+      "icon": "pipm_joy_wizard.png",
+      "title": {
+        "en": "Dress up Pipi",
+        "ko": "피피 꾸미기",
+        "ja": "ピピのきせかえ"
+      },
+      "text": {
+        "en": "30+ outfits and 6 board themes.",
+        "ko": "의상 30가지 이상과 보드 테마 6가지를 제공합니다.",
+        "ja": "服30種類以上、ボードテーマ6種類。"
+      }
+    }
+  ],
+  "support": {
+    "lead": {
+      "en": "Find your answer below, or write to us.",
+      "ko": "자주 묻는 질문을 확인해 주십시오. 해결되지 않으면 이메일로 문의해 주시기 바랍니다.",
+      "ja": "下のよくある質問をご覧ください。見つからないときはメールでどうぞ。"
+    },
+    "faq": [
+      {
+        "q": {
+          "en": "How do I restore a purchase?",
+          "ko": "구매 복원 방법",
+          "ja": "購入を復元するには？"
+        },
+        "a": {
+          "en": "Open the coin shop and tap Restore Purchases. Rewards Without Ads comes back; coins are used up when spent and cannot be restored.",
+          "ko": "코인 상점에서 구매 복원을 누르시면 '광고 없이 보상 받기'가 복원됩니다. 코인은 사용하면 없어지는 상품이므로 복원되지 않습니다.",
+          "ja": "コインショップで「購入を復元」をタップしてください。「広告なしでボーナス」が元にもどります。コインは使うとなくなる商品のため復元できません。"
+        }
+      },
+      {
+        "q": {
+          "en": "Can I move my progress to a new iPhone?",
+          "ko": "새 아이폰으로 진행 상황 이전",
+          "ja": "新しい iPhone に進行状況を移せますか？"
+        },
+        "a": {
+          "en": "Progress is stored on the device. The game has no account or server backup of its own.",
+          "ko": "게임 진행 상황은 기기에 저장됩니다. 게임 자체의 계정이나 서버 백업은 제공하지 않습니다.",
+          "ja": "進行状況は端末に保存されます。ゲーム独自のアカウントやサーバーへのバックアップはありません。"
+        }
+      },
+      {
+        "q": {
+          "en": "An ad didn't play or didn't give a reward",
+          "ko": "광고가 나오지 않거나 보상이 지급되지 않는 경우",
+          "ja": "広告が出ない、ボーナスがもらえない"
+        },
+        "a": {
+          "en": "Check your internet connection and try again a little later. If it keeps happening, email us.",
+          "ko": "인터넷 연결을 확인하신 후 잠시 뒤에 다시 시도해 주십시오. 문제가 계속되면 이메일로 문의해 주시기 바랍니다.",
+          "ja": "インターネット接続を確認し、少し待ってからもう一度お試しください。続く場合はメールでお知らせください。"
+        }
+      },
+      {
+        "q": {
+          "en": "How do I get a refund?",
+          "ko": "환불 안내",
+          "ja": "返金してもらうには？"
+        },
+        "a": {
+          "en": "Apple handles payments and refunds: https://reportaproblem.apple.com",
+          "ko": "결제와 환불은 Apple에서 처리합니다: https://reportaproblem.apple.com",
+          "ja": "お支払いと返金は Apple が対応します: https://reportaproblem.apple.com"
+        }
+      },
+      {
+        "q": {
+          "en": "How do hearts refill?",
+          "ko": "하트 충전 안내",
+          "ja": "ハートはいつ回復しますか？"
+        },
+        "a": {
+          "en": "You hold up to 5 hearts, and one comes back every 20 minutes. You lose a heart only when you fail a level, from level 21 on; clearing a level keeps it.",
+          "ko": "하트는 최대 5개이며 20분마다 1개씩 충전됩니다. 레벨 21부터 실패했을 때만 줄어들고, 레벨을 완료하면 줄어들지 않습니다.",
+          "ja": "ハートは5個まで持てて、20分ごとに1個回復します。レベル21から、失敗したときだけ減り、クリアすれば減りません。"
+        }
+      },
+      {
+        "q": {
+          "en": "How do I change the language or turn off notifications?",
+          "ko": "언어 및 알림 설정",
+          "ja": "言語の変更や通知のオフはどこで？"
+        },
+        "a": {
+          "en": "Open Settings in the game. The language, music, sound effects, vibration, notifications and Calm effects are all there.",
+          "ko": "게임의 설정에서 언어, 배경음, 효과음, 진동, 알림, 화면 효과 약하게를 변경할 수 있습니다.",
+          "ja": "ゲームの「設定」を開いてください。言語、BGM、効果音、振動、通知、「演出ひかえめ」をここで変更できます。"
+        }
+      },
+      {
+        "q": {
+          "en": "Can I see the tutorials again?",
+          "ko": "처음에 나온 설명 다시 보기",
+          "ja": "最初の説明をもう一度見られますか？"
+        },
+        "a": {
+          "en": "Yes. Tap Replay Guides in Settings. Your stars and coins stay.",
+          "ko": "설정에서 가이드 다시 보기를 누르시면 됩니다. 별과 코인은 그대로 유지됩니다.",
+          "ja": "はい。「設定」の「ガイドをもう一度見る」をタップしてください。星とコインはそのままです。"
+        }
+      }
+    ],
+    "contact": {
+      "en": "Tell us your iPhone model, iOS version and the game version shown at the bottom of Settings.",
+      "ko": "아이폰 기종, iOS 버전, 설정 맨 아래에 표시된 게임 버전을 함께 적어 주시면 더 빠르게 도와드릴 수 있습니다.",
+      "ja": "iPhone の機種、iOS のバージョン、設定のいちばん下にあるゲームのバージョンもお書きください。"
+    }
+  },
+  "privacy": {
+    "updated": "2027-01-01",
+    "sections": [
+      {
+        "title": {
+          "en": "What stays on your device",
+          "ko": "기기에만 저장되는 정보",
+          "ja": "端末にだけ保存されるもの"
+        },
+        "text": {
+          "en": "We never ask for your name, email or contact details. Your game progress (levels, stars, coins, settings) is stored on your device and is not sent to us. Deleting the app deletes it.",
+          "ko": "이름, 이메일, 연락처를 요구하지 않습니다. 게임 진행 정보(레벨, 별, 코인, 설정)는 기기에 저장되며 당사로 전송되지 않습니다. 앱을 삭제하면 함께 삭제됩니다.",
+          "ja": "名前、メールアドレス、連絡先をたずねることはありません。ゲームの進行状況（レベル、星、コイン、設定）は端末に保存され、当方には送信されません。アプリを削除するといっしょに削除されます。"
+        }
+      },
+      {
+        "title": {
+          "en": "Ads",
+          "ko": "광고",
+          "ja": "広告"
+        },
+        "text": {
+          "en": "Optional rewarded ads, which you choose to watch, are served by Google AdMob. To show and measure ads and keep its service working, Google may collect device identifiers (the advertising ID only if you allow tracking), IP address, approximate location estimated from it, ad views and taps, and diagnostic data such as crashes and performance. How Google uses and keeps this data: https://policies.google.com/technologies/partner-sites",
+          "ko": "이용자가 원할 때만 시청하는 보상형 광고에 Google AdMob을 사용합니다. Google은 광고를 표시하고 측정하며 서비스를 유지하기 위해 기기 식별자(광고 ID는 추적을 허용한 경우에만), IP 주소와 이를 통해 추정한 대략적인 위치, 광고를 보고 누른 기록, 충돌 및 성능 등의 진단 정보를 수집할 수 있습니다. Google의 정보 이용 및 보관 방식: https://policies.google.com/technologies/partner-sites",
+          "ja": "見たいときだけ見るリワード広告に Google AdMob を使用しています。Google は広告の表示と効果測定、サービスの維持のために、端末の識別子（広告IDはトラッキングを許可した場合のみ）、IPアドレスとそこから推定したおおよその位置情報、広告の表示やタップの履歴、クラッシュやパフォーマンスなどの診断情報を収集することがあります。Google によるデータの利用と保管: https://policies.google.com/technologies/partner-sites"
+        }
+      },
+      {
+        "title": {
+          "en": "Your choices",
+          "ko": "이용자의 선택",
+          "ja": "選べること"
+        },
+        "text": {
+          "en": "You can allow or refuse tracking when the game asks, and change it later in iPhone Settings > Privacy & Security > Tracking. In the EU, the UK and some other regions you are asked for consent before ads, and you can change your answer in the game under Settings > Ad Privacy Settings. Rewards and the number of ads are the same either way.",
+          "ko": "추적 허용 여부는 게임에서 요청할 때 선택할 수 있으며, 이후 아이폰 설정 > 개인정보 보호 및 보안 > 추적에서 변경할 수 있습니다. 유럽연합, 영국 등 일부 지역에서는 광고 표시 전에 동의를 요청하며, 게임의 설정 > 광고 개인정보 설정에서 변경할 수 있습니다. 어느 쪽을 선택하셔도 보상과 광고 수는 같습니다.",
+          "ja": "トラッキングの許可はゲームがたずねたときに選べます。あとから iPhone の「設定」>「プライバシーとセキュリティ」>「トラッキング」で変更できます。EU、イギリスなどでは広告の前に同意をたずね、ゲームの「設定」>「広告のプライバシー設定」から変更できます。どちらを選んでも、ほうびと広告の数は変わりません。"
+        }
+      },
+      {
+        "title": {
+          "en": "Payments",
+          "ko": "결제",
+          "ja": "お支払い"
+        },
+        "text": {
+          "en": "In-app purchases are processed by Apple. We never receive your card or payment details.",
+          "ko": "인앱 구매는 Apple에서 처리합니다. 당사는 카드나 결제 정보를 받지 않습니다.",
+          "ja": "アプリ内課金は Apple が処理します。カードや支払い情報を受け取ることはありません。"
+        }
+      },
+      {
+        "title": {
+          "en": "Leaderboards",
+          "ko": "순위표",
+          "ja": "ランキング"
+        },
+        "text": {
+          "en": "If you are signed in to Game Center, your score and Pipi's outfit are sent to Apple's Game Center and shown with your Game Center nickname.",
+          "ko": "Game Center에 로그인되어 있으면 점수와 피피의 차림이 Apple의 Game Center로 전송되며, Game Center 별명과 함께 표시됩니다.",
+          "ja": "Game Center にサインインしていると、スコアとピピの衣装が Apple の Game Center に送信され、Game Center のニックネームとともに表示されます。"
+        }
+      },
+      {
+        "title": {
+          "en": "Children",
+          "ko": "아동",
+          "ja": "お子さまについて"
+        },
+        "text": {
+          "en": "The game is not directed at children under 13, and we do not knowingly collect their personal information.",
+          "ko": "만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.",
+          "ja": "13歳未満のお子さまを対象としておらず、お子さまの個人情報を意図して収集することはありません。"
+        }
+      },
+      {
+        "title": {
+          "en": "Questions and requests",
+          "ko": "문의와 요청",
+          "ja": "お問い合わせ"
+        },
+        "text": {
+          "en": "To ask about this policy or your data, write to {mail}. If you email us, we use your address only to reply. If this policy changes, we update this page and the date above.",
+          "ko": "이 방침이나 본인의 정보에 대한 문의는 {mail} 로 보내 주시기 바랍니다. 보내 주신 이메일 주소는 답변에만 사용합니다. 방침이 변경되면 이 페이지와 위의 날짜를 수정합니다.",
+          "ja": "このポリシーやご自身の情報については {mail} までご連絡ください。いただいたメールアドレスは返信にのみ使用します。ポリシーを変更したときは、このページと上の日付を更新します。"
+        }
+      }
+    ]
+  }
+}

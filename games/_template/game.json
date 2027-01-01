@@ -1,0 +1,111 @@
+{
+  "name": {
+    "en": "New Game",
+    "ko": "새 게임",
+    "ja": "新しいゲーム"
+  },
+  "tagline": {
+    "en": "One line about the game",
+    "ko": "게임 한 줄 소개",
+    "ja": "ゲームをひとことで紹介"
+  },
+  "headline": {
+    "en": "A short title for the intro",
+    "ko": "소개 제목",
+    "ja": "紹介のタイトル"
+  },
+  "intro": {
+    "en": "Two or three sentences about the game.",
+    "ko": "게임을 두세 문장으로 소개합니다.",
+    "ja": "ゲームを2、3文で紹介します。"
+  },
+  "icon": "icon.png",
+  "share_image": "",
+  "hero": {
+    "image": "icon.png",
+    "zoom": 100
+  },
+  "cast": [],
+  "colors": {
+    "sky": [
+      "#10324f",
+      "#1f6f8b",
+      "#49b6a8",
+      "#ffe08a"
+    ],
+    "header": [
+      "#10324f",
+      "#1a5573",
+      "#1f6f8b"
+    ]
+  },
+  "pals": {
+    "game": [],
+    "support": [],
+    "privacy": []
+  },
+  "stores": [],
+  "screenshots": {
+    "en": [],
+    "ko": [],
+    "ja": []
+  },
+  "features": [
+    {
+      "icon": "",
+      "title": {
+        "en": "Feature",
+        "ko": "특징",
+        "ja": "特徴"
+      },
+      "text": {
+        "en": "What is fun about it.",
+        "ko": "재미있는 점을 소개합니다.",
+        "ja": "楽しいところを書きます。"
+      }
+    }
+  ],
+  "support": {
+    "lead": {
+      "en": "Find your answer below, or write to us.",
+      "ko": "자주 묻는 질문을 확인해 주십시오. 해결되지 않으면 이메일로 문의해 주시기 바랍니다.",
+      "ja": "下のよくある質問をご覧ください。見つからないときはメールでどうぞ。"
+    },
+    "faq": [
+      {
+        "q": {
+          "en": "Question",
+          "ko": "질문",
+          "ja": "質問"
+        },
+        "a": {
+          "en": "Answer",
+          "ko": "답변입니다.",
+          "ja": "答え"
+        }
+      }
+    ],
+    "contact": {
+      "en": "Tell us your device, its system version and the game version.",
+      "ko": "기기 이름, 시스템 버전, 게임 버전을 함께 적어 주시면 더 빠르게 도와드릴 수 있습니다.",
+      "ja": "端末の機種、OSのバージョン、ゲームのバージョンもお書きください。"
+    }
+  },
+  "privacy": {
+    "updated": "YYYY-MM-DD",
+    "sections": [
+      {
+        "title": {
+          "en": "TODO",
+          "ko": "TODO",
+          "ja": "TODO"
+        },
+        "text": {
+          "en": "TODO: describe what this game really collects. Do not copy another game's policy unchecked.",
+          "ko": "TODO: 이 게임이 실제로 모으는 정보를 적어요. 다른 게임의 방침을 확인 없이 베끼지 마세요.",
+          "ja": "TODO"
+        }
+      }
+    ]
+  }
+}
