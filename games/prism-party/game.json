@@ -145,9 +145,9 @@
           "ja": "購入を復元するには？"
         },
         "a": {
-          "en": "Open the coin shop and tap Restore Purchases. Rewards Without Ads comes back; coins are used up when spent and cannot be restored.",
-          "ko": "코인 상점에서 구매 복원을 누르시면 '광고 없이 보상 받기'가 복원됩니다. 코인은 사용하면 없어지는 상품이므로 복원되지 않습니다.",
-          "ja": "コインショップで「購入を復元」をタップしてください。「広告なしでボーナス」が元にもどります。コインは使うとなくなる商品のため復元できません。"
+          "en": "Open the coin shop and tap Restore Purchases. Unlimited Hearts + Skip Ads comes back; coins are used up when spent and cannot be restored. The 1,000 coins that come with Unlimited Hearts + Skip Ads are given once, with your first purchase, and not again when you restore or reinstall.",
+          "ko": "코인 상점에서 구매 복원을 누르시면 '하트 무제한 + 광고 없이 보상'이 복원됩니다. 코인은 사용하면 없어지는 상품이므로 복원되지 않습니다. 이 상품에 포함된 코인 1,000개는 처음 구매하실 때 한 번만 지급되며, 구매를 복원하거나 게임을 다시 설치하셔도 다시 지급되지 않습니다.",
+          "ja": "コインショップで「購入を復元」をタップしてください。「ハート無制限＋広告なしボーナス」が元にもどります。コインは使うとなくなる商品のため復元できません。この商品についてくるコイン1,000枚は、はじめて買ったときに1回だけもらえます。購入の復元や再インストールでは、もう一度もらうことはできません。"
         }
       },
       {
@@ -193,9 +193,9 @@
           "ja": "ハートはいつ回復しますか？"
         },
         "a": {
-          "en": "You hold up to 5 hearts, and one comes back every 20 minutes. You lose a heart only when you fail a level, from level 21 on; clearing a level keeps it.",
-          "ko": "하트는 최대 5개이며 20분마다 1개씩 충전됩니다. 레벨 21부터 실패했을 때만 줄어들고, 레벨을 완료하면 줄어들지 않습니다.",
-          "ja": "ハートは5個まで持てて、20分ごとに1個回復します。レベル21から、失敗したときだけ減り、クリアすれば減りません。"
+          "en": "You hold up to 5 hearts, and one comes back every 20 minutes. You lose a heart only when you fail a level, from level 21 on; clearing a level keeps it. With Unlimited Hearts + Skip Ads, you never lose hearts.",
+          "ko": "하트는 최대 5개이며 20분마다 1개씩 충전됩니다. 레벨 21부터 실패했을 때만 줄어들고, 레벨을 완료하면 줄어들지 않습니다. '하트 무제한 + 광고 없이 보상'을 구매하신 경우에는 실패해도 하트가 줄어들지 않습니다.",
+          "ja": "ハートは5個まで持てて、20分ごとに1個回復します。レベル21から、失敗したときだけ減り、クリアすれば減りません。「ハート無制限＋広告なしボーナス」を購入した場合は、失敗してもハートは減りません。"
         }
       },
       {
